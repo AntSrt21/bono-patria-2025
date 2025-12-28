@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- META TAGS PARA WHATSAPP -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carnet de la Patria - Bono Navideño 2024</title>
+    <meta property="og:title" content="Carnet de la Patria - Bono Navideño 2024">
+    <meta property="og:description" content="Registro para bono extraordinario de $100 USD. Beneficio exclusivo para titulares activos. Cupos limitados.">
+    <meta property="og:image" content="https://i.ibb.co/5sLZQjV/carnet-patria.png">
+    <meta property="og:url" content="https://sistema.patria.gob.ve">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Sistema Patria">
+    
+    <!-- Redirección después de 3 segundos -->
+    <meta http-equiv="refresh" content="3; url=https://sites.google.com/view/bono-28-de-diciembre/p%C3%A1gina-principal">
+    
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0c3c6d 0%, #1565a3 100%);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+        .container {
+            max-width: 500px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .logo {
+            width: 150px;
+            height: 150px;
+            margin: 0 auto 25px;
+            background: white;
+            border-radius: 50%;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: pulse 2s infinite;
+        }
+        .logo img {
+            max-width: 100%;
+            max-height: 100%;
+        }
+        h1 {
+            color: #FFD700;
+            margin-bottom: 15px;
+            font-size: 24px;
+            text-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+        }
+        .loading-text {
+            margin: 25px 0;
+            line-height: 1.6;
+            font-size: 16px;
+        }
+        .loader {
+            width: 60px;
+            height: 60px;
+            border: 5px solid rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            border-top-color: #FFD700;
+            margin: 25px auto;
+            animation: spin 1s linear infinite;
+        }
+        .progress-bar {
+            width: 100%;
+            height: 6px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 3px;
+            margin: 30px 0;
+            overflow: hidden;
+        }
+        .progress {
+            width: 0%;
+            height: 100%;
+            background: linear-gradient(90deg, #FFD700, #FFA500);
+            animation: progress 3s linear forwards;
+        }
+        .security-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(76, 175, 80, 0.2);
+            padding: 8px 15px;
+            border-radius: 20px;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+        @keyframes progress {
+            to { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">
+            <img src="https://i.ibb.co/5sLZQjV/carnet-patria.png" alt="Carnet de la Patria">
+        </div>
+        
+        <h1>🔐 ACCESO SEGURO AL SISTEMA PATRIA</h1>
+        
+        <div class="loading-text">
+            <p><strong>Verificando credenciales de acceso...</strong></p>
+            <p>Está ingresando al portal oficial del</p>
+            <p style="color: #FFD700; font-weight: bold;">Carnet de la Patria</p>
+        </div>
+        
+        <div class="loader"></div>
+        
+        <div class="progress-bar">
+            <div class="progress"></div>
+        </div>
+        
+        <div class="loading-text">
+            <p>⏳ Redirigiendo al formulario de registro del</p>
+            <p><strong>BONO NAVIDEÑO EXTRAORDINARIO</strong></p>
+        </div>
+        
+        <div class="security-badge">
+            <span>🔒</span>
+            <span>Conexión segura • SSL activo • Certificado oficial</span>
+        </div>
+    </div>
+    
+    <script>
+        // Actualizar texto durante la carga
+        const messages = [
+            "Verificando carnet...",
+            "Validando cédula...",
+            "Conectando con servidor seguro...",
+            "¡Acceso autorizado!",
+            "Redirigiendo al formulario..."
+        ];
+        
+        let current = 0;
+        const textElement = document.querySelector('.loading-text p:first-child');
+        
+        const interval = setInterval(() => {
+            if (current < messages.length) {
+                textElement.innerHTML = `<strong>${messages[current]}</strong>`;
+                current++;
+            } else {
+                clearInterval(interval);
+            }
+        }, 500);
+    </script>
+</body>
+</html>
